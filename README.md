@@ -1,95 +1,174 @@
-# 🛒 Amazon Deals Telegram Bot (Offerte Amazon)
+# 🛒 Amazon Deals Telegram Bot
 
-Un bot Telegram automatico per pubblicare offerte Amazon nei tuoi canali Telegram italiani.
+**🇮🇹 Italiano · 🇬🇧 English · 🇷🇺 Русский**
 
-## 📋 Caratteristiche
+## 🇬🇧 English
 
-- 🔍 **Ricerca automatica** di offerte Amazon tramite API
-- 🇮🇹 **Contenuti in italiano** - descrizioni e formattazione localizzate
-- 📱 **Multi-canale** - pubblica in più canali Telegram contemporaneamente
-- ⏰ **Pianificazione** - programma gli orari di pubblicazione
-- 🏷️ **Filtri** - per categoria, prezzo, sconto minimo
-- 📊 **Statistiche** - monitoraggio delle performance dei deal
-- 🖼️ **Immagini** - inclusione di anteprime dei prodotti
-- 🔗 **Link di affiliazione** - supporto per Amazon Affiliate
+A Telegram bot that automatically finds and publishes Amazon deals in your Telegram channels.
 
-## 🚀 Installazione
+### Features
+- 🔍 **Automatic deal search** from Amazon Italy (amazon.it)
+- 🇮🇹 **Italian content** - localized descriptions and formatting
+- 📱 **Multi-channel** - publish to multiple Telegram channels
+- ⏰ **Scheduling** - configurable posting times
+- 🏷️ **Filters** - by category, price, minimum discount
+- 📊 **Statistics** - deal performance monitoring
+- 🖼️ **Images** - product preview thumbnails
+- 🔗 **Affiliate links** - Amazon Associates support
 
+### Quick Start
 ```bash
-# Clona il repository
-git clone <your-repo-url>
-cd Amazon_Deals_Bot
-
-# Installa le dipendenze
+git clone https://github.com/Otec999/Amazon-Deals-Telegram-Bot.git
+cd Amazon-Deals-Telegram-Bot
 pip install -r requirements.txt
-
-# Configura il bot
 cp config.example.py config.py
-# Modifica config.py con i tuoi token e ID canali
-
-# Avvia il bot
+# Edit config.py with your settings
 python bot.py
 ```
 
-## ⚙️ Configurazione
+### Commands
+| Command | Description |
+|---------|-------------|
+| `/start` | Start the bot |
+| `/help` | Show help |
+| `/status` | Bot status & statistics |
+| `/post_now` | Publish a deal immediately |
+| `/search <keyword>` | Search for deals |
+| `/pause` | Pause publishing |
+| `/resume` | Resume publishing |
+| `/add_channel <ID>` | Add a channel |
+| `/remove_channel <ID>` | Remove a channel |
+| `/settings` | Interactive settings |
 
-1. **Ottieni un Token Bot** da [@BotFather](https://t.me/BotFather) su Telegram
-2. **Aggiungi il bot** come amministratore dei tuoi canali
-3. **Configura** i parametri in `config.py`:
-   - `BOT_TOKEN` - Token del tuo bot Telegram
-   - `CHANNEL_IDS` - ID dei canali dove pubblicare
-   - `AMAZON_ASSOCIATE_TAG` - Il tuo tag affiliato Amazon (opzionale)
-   - `CHECK_INTERVAL` - Intervallo di controllo nuove offerte (minuti)
-   - Categorie e filtri dei prezzi
+---
 
-## 🔧 Comandi
+## 🇮🇹 Italiano
 
+Un bot Telegram automatico per pubblicare offerte Amazon nei tuoi canali Telegram italiani.
+
+### Caratteristiche
+- 🔍 **Ricerca automatica** di offerte Amazon Italia
+- 🇮🇹 **Contenuti localizzati** in italiano
+- 📱 **Multi-canale** - pubblica in più canali
+- ⏰ **Pianificazione** orari personalizzati
+- 🏷️ **Filtri** per categoria, prezzo, sconto
+- 📊 **Statistiche** di performance
+- 🖼️ **Immagini** anteprime prodotto
+- 🔗 **Link di affiliazione** Amazon
+
+### Avvio Rapido
+```bash
+git clone https://github.com/Otec999/Amazon-Deals-Telegram-Bot.git
+cd Amazon-Deals-Telegram-Bot
+pip install -r requirements.txt
+cp config.example.py config.py
+# Modifica config.py con le tue impostazioni
+python bot.py
+```
+
+### Comandi
 | Comando | Descrizione |
 |---------|-------------|
 | `/start` | Avvia il bot |
 | `/help` | Mostra aiuto |
-| `/status` | Stato del bot e statistiche |
-| `/post_now` | Pubblica un'offerta immediatamente |
-| `/add_channel <ID>` | Aggiungi un canale |
-| `/remove_channel <ID>` | Rimuovi un canale |
-| `/pause` | Metti in pausa la pubblicazione |
-| `/resume` | Riprendi la pubblicazione |
-| `/categories` | Mostra le categorie disponibili |
-| `/next_deal` | Mostra la prossima offerta programmata |
+| `/status` | Stato e statistiche |
+| `/post_now` | Pubblica offerta ora |
+| `/search <parola>` | Cerca offerte |
+| `/pause` | Metti in pausa |
+| `/resume` | Riprendi |
+| `/add_channel <ID>` | Aggiungi canale |
+| `/remove_channel <ID>` | Rimuovi canale |
+| `/settings` | Impostazioni |
 
-## 📁 Struttura del Progetto
+---
+
+## 🇷🇺 Русский
+
+Telegram бот для автоматической публикации предложений Amazon в итальянских каналах Telegram.
+
+### Возможности
+- 🔍 **Автоматический поиск** предложений Amazon Италия
+- 🇮🇹 **Контент на итальянском** языке
+- 📱 **Несколько каналов** - публикация в разные каналы
+- ⏰ **Расписание** - настраиваемое время публикации
+- 🏷️ **Фильтры** по категории, цене, скидке
+- 📊 **Статистика** эффективности
+- 🖼️ **Изображения** товаров
+- 🔗 **Партнёрские ссылки** Amazon Associates
+
+### Быстрый Старт
+```bash
+git clone https://github.com/Otec999/Amazon-Deals-Telegram-Bot.git
+cd Amazon-Deals-Telegram-Bot
+pip install -r requirements.txt
+cp config.example.py config.py
+# Отредактируйте config.py
+python bot.py
+```
+
+### Команды
+| Команда | Описание |
+|---------|----------|
+| `/start` | Запуск бота |
+| `/help` | Помощь |
+| `/status` | Статус и статистика |
+| `/post_now` | Опубликовать сейчас |
+| `/search <слово>` | Поиск предложений |
+| `/pause` | Пауза |
+| `/resume` | Продолжить |
+| `/add_channel <ID>` | Добавить канал |
+| `/remove_channel <ID>` | Удалить канал |
+| `/settings` | Настройки |
+
+---
+
+## ⚙️ Configuration / Configurazione / Настройка
+
+1. **Get a Bot Token** from [@BotFather](https://t.me/BotFather) on Telegram
+2. **Add the bot** as administrator to your channels
+3. **Configure** `config.py`:
+   - `BOT_TOKEN` - Your Telegram bot token
+   - `CHANNEL_IDS` - Channel IDs to publish in
+   - `AMAZON_ASSOCIATE_TAG` - Your Amazon affiliate tag (optional)
+   - `CHECK_INTERVAL` - Deal check interval (minutes)
+   - Category and price filters
+
+## 📁 Project Structure / Struttura / Структура
 
 ```
 Amazon_Deals_Bot/
-├── bot.py                 # Main bot script
-├── config.py              # Configurazione
-├── requirements.txt       # Dipendenze
-├── deals/                 # Modulo offerte
-│   ├── __init__.py
-│   ├── fetcher.py         # Recupero offerte
-│   ├── formatter.py       # Formattazione messaggi
-│   └── scheduler.py       # Pianificazione
-├── utils/                 # Utility
-│   ├── __init__.py
-│   ├── database.py        # Database SQLite
-│   └── helpers.py         # Funzioni di supporto
-├── data/                  # Dati persistenti
-│   └── deals.db           # Database SQLite
-└── logs/                  # Log files
-    └── bot.log
+├── bot.py                 # 🚀 Main bot script
+├── config.py              # ⚙️ Configuration
+├── config.example.py      # 📋 Example config
+├── requirements.txt       # 📦 Dependencies
+├── run.bat                # 🪟 Windows launcher
+├── run.sh                 # 🐧 Linux/Mac launcher
+├── deals/                 # 📦 Deals module
+│   ├── fetcher.py         # 🔍 Deal fetching
+│   ├── formatter.py       # 📝 Message formatting
+│   └── scheduler.py       # ⏰ Post scheduling
+├── utils/                 # 🔧 Utilities
+│   ├── database.py        # 🗄️ SQLite database
+│   └── helpers.py         # Helper functions
+├── data/                  # 💾 Persistent data
+└── logs/                  # 📋 Log files
 ```
 
-## 🔄 Modalità di Funzionamento
+## 🔄 Operation Modes / Modalità / Режимы
 
-### Auto Mode
-Il bot controlla automaticamente le offerte Amazon a intervalli regolari e le pubblica nei canali configurati.
+### Auto Mode 🤖
+Bot automatically checks Amazon deals and publishes them to configured channels.
 
-### Semi-Auto Mode
-Il bot trova le offerte e le invia a un canale di moderazione; tu approvi o rifiuti manualmente prima della pubblicazione.
+### Semi-Auto Mode 🔍
+Bot sends deals to a moderation channel for approval before publishing.
 
-### Manual Mode
-Usa `/post_now` per pubblicare un'offerta specifica o da una categoria.
+### Manual Mode ✋
+Use `/post_now` or `/search` commands to manually publish deals.
 
-## 🛡️ Licenza
+## 🛡️ License / Licenza / Лицензия
 
 MIT License
+
+---
+
+**👤 Author: Otec999** | 📧 [GitHub](https://github.com/Otec999)
