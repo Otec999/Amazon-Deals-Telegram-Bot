@@ -1,3 +1,5 @@
+**English** · [Русский](README_RU.md) · [Azərbaycan](README_AZ.md)
+
 # 🛒 Amazon Deals Telegram Bot
 
 **🇮🇹 Italiano · 🇬🇧 English · 🇷🇺 Русский**
