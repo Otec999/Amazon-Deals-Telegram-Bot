@@ -1,3 +1,5 @@
+<img src="./assets/banner.svg" width="100%" alt="Amazon Deals">
+
 [English](README.md) · [Русский](README_RU.md) · **Azərbaycan**
 
 # 🛒 Amazon Deals Telegram Bot

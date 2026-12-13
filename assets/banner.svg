@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="260" viewBox="0 0 1280 260" role="img" aria-labelledby="title desc">
+  <title id="title">Amazon Deals</title>
+  <desc id="desc">Amazon.it deals in Telegram, with filters and a schedule.</desc>
+  <rect width="1280" height="260" fill="#eff1f5"/>
+  <rect width="1280" height="6" fill="#8839ef"/>
+  <text x="64" y="78" fill="#8839ef" font-family="Segoe UI, Noto Sans, DejaVu Sans, sans-serif" font-size="14" letter-spacing="4">OTEC</text>
+  <text x="60" y="150" fill="#4c4f69" font-family="Segoe UI, Noto Sans, DejaVu Sans, sans-serif" font-size="52">Amazon Deals</text>
+  <text x="64" y="198" fill="#137980" font-family="Segoe UI, Noto Sans, DejaVu Sans, sans-serif" font-size="22">Amazon.it deals in Telegram, with filters and a schedule.</text>
+</svg>
